@@ -215,4 +215,9 @@ Built with ❤️ by Nishant Trivedi.
 
 ## License
 
-This project is licensed under the MIT License.
+Copyright (c) 2026 Nishant Trivedi. All Rights Reserved.
+
+LaunchPilot AI is proprietary software. Unauthorized copying,
+modification, distribution, or commercial use is prohibited.
+
+See the [LICENSE](LICENSE) file for full terms.
